@@ -15,7 +15,7 @@
 import { csv } from 'd3-fetch';
 
 const DATA_URL =
-	'https://docs.google.com/spreadsheets/d/e/2PACX-1vRLonylYgcQ2GAFWBxA4ftew_2ugPbOFkAPNeIugaD8a2YcrOr7H9Vf-xWn5gceHmeFwdS8ccTQjkYH/pub?gid=1389104480&single=true&output=csv';
+	'https://docs.google.com/spreadsheets/d/e/2PACX-1vSgmG1aqalDCWoawTTTePXlD72H-gpJK4ptqMXO37N-gDTirCKRAK37F50AdzO8ZgiQsnxX9PHMhZZK/pub?gid=1389104480&single=true&output=csv';
 
 const NUMERIC_FIELDS = new Set([
 	'direct_subsidies',
