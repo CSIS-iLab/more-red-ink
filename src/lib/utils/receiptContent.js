@@ -154,8 +154,8 @@ export const receiptContent = {
 					userDriven: {
 						by: 'stateInvestmentFunds',
 						text: {
-							tenPercent: '10% of equity funding from state institutions.',
-							oneHundredPercent: '100% of equity funding from state institutions.'
+							tenPercent: '10 percent of equity funding from state institutions.',
+							oneHundredPercent: '100 percent of equity funding from state institutions.'
 						}
 					},
 					fastTrack: {
@@ -196,9 +196,9 @@ export const receiptContent = {
 						by: 'procurementCoverage',
 						text: {
 							allItems:
-								'Total: Includes all procurement reported to the WTO (or national sources where unavailable) including goods, services, and construction.',
+								'Total: Includes all procurement reported to the WTO (or national sources, where unavailable), including goods, services, and construction.',
 							totalGoods:
-								'Total Goods: Includes all goods procurement reported to the WTO (or national sources where unavailable ',
+								'Total Goods: Includes all goods procurement reported to the WTO (or national sources, where unavailable).',
 							centralGoods:
 								'Central Goods: Includes all goods procurement at the central government level reported to the WTO (or national sources where unavailable).',
 							excludeAll: 'Excluded: Procurement not counted.'

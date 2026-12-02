@@ -20,7 +20,7 @@
 		<p>
 			The Industrial Policy Spending Calculator, developed by CSIS's <CreditsLink href="https://www.csis.org/programs/chinese-business-and-economics">Trustee Chair in Chinese Business and Economics</CreditsLink> and the <CreditsLink href="https://www.csis.org/dracopoulos-ideas-lab">Andreas C. Dracopoulos iDeas Lab</CreditsLink>, seeks to break this impasse by providing extensive
 			data on industrial policy spending by China and seven other economies—Brazil, France, Germany,
-			Japan, South Korea, Taiwan, and the United States—for the years 2019–2024. The calculator’s
+			Japan, South Korea, Taiwan, and the United States—for the years 2019 to 2024. The calculator’s
 			underlying data is composed of multiple industrial policy spending tools from each economy,
 			including fiscal subsidies, below-market credit, and government procurement. Because there are
 			reasonable alternative ways to estimate the value of the different spending tools, the
