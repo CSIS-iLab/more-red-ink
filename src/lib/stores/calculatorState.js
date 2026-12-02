@@ -64,6 +64,17 @@ const initialState = {
 const getInitialState = () => structuredClone(initialState);
 
 /**
+ * sessionStorage, or null when unavailable (browsers blocking site data throw on access).
+ */
+const getSessionStorage = () => {
+	try {
+		return typeof sessionStorage === 'undefined' ? null : sessionStorage;
+	} catch {
+		return null;
+	}
+};
+
+/**
  * Merge persisted settings with current defaults without allowing null values
  * to overwrite valid defaults.
  */
@@ -118,9 +129,11 @@ const createCalculatorState = () => {
 	 * Persist the current calculator state for this browser session.
 	 */
 	const persistState = (state) => {
-		if (typeof sessionStorage === 'undefined') return;
-
-		sessionStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+		try {
+			getSessionStorage()?.setItem(STORAGE_KEY, JSON.stringify(state));
+		} catch {
+			// Storage is full or blocked; the estimate still works without it.
+		}
 	};
 
 	subscribe((state) => {
@@ -135,8 +148,10 @@ const createCalculatorState = () => {
 	const initialize = () => {
 		if (initialized) return;
 
-		if (typeof sessionStorage !== 'undefined') {
-			const savedState = sessionStorage.getItem(STORAGE_KEY);
+		const storage = getSessionStorage();
+
+		if (storage) {
+			const savedState = storage.getItem(STORAGE_KEY);
 
 			if (savedState) {
 				try {
@@ -161,7 +176,7 @@ const createCalculatorState = () => {
 						)
 					});
 				} catch {
-					sessionStorage.removeItem(STORAGE_KEY);
+					storage.removeItem(STORAGE_KEY);
 				}
 			}
 		}
@@ -297,9 +312,7 @@ const createCalculatorState = () => {
 	const reset = () => {
 		set(getInitialState());
 
-		if (typeof sessionStorage !== 'undefined') {
-			sessionStorage.removeItem(STORAGE_KEY);
-		}
+		getSessionStorage()?.removeItem(STORAGE_KEY);
 	};
 
 	return {
