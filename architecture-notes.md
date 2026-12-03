@@ -1,5 +1,13 @@
 # More Red Ink --- Architecture & Development Notes
 
+> **Status (2026-12):** This is the design record written before implementation. Its
+> reasoning — keeping source data, user choices and calculated data separate; validating
+> share links instead of guessing — still holds and is worth reading. Several details have
+> since changed (for example `/visualizer` is now `/results`, User-Driven has six choices,
+> and chart settings reset when you return to the form). For current behavior see
+> `README.md` and `docs/`; the full list of differences is in
+> `docs/state-and-navigation.md` → "Where the code differs from architecture-notes.md".
+
 This document captures the current MRI file structure and the
 architectural decisions made during pre-development stress testing. It
 is intended to be a practical implementation reference, not a final
