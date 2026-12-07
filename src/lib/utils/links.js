@@ -4,8 +4,7 @@
 
 import { resolve } from '$app/paths';
 
-// TODO: Replace with the confirmed More Red Ink report URL.
-export const REPORT_URL = 'https://www.csis.org/';
+export const REPORT_URL = 'https://www.csis.org/analysis/more-red-ink';
 
 export const CSIS_URL = 'https://www.csis.org/';
 

@@ -124,7 +124,7 @@
 				Trustee Chair
 			</a>
 			<a
-				href="https://www.csis.org/programs/chinese-business-and-economics"
+				href="https://www.csis.org/analysis/more-red-ink"
 				class="text-label-x-small"
 				target="_blank"
 				rel="noopener noreferrer"
@@ -175,7 +175,7 @@
 		</a>
 
 		<a
-			href="https://www.csis.org/programs/chinese-business-and-economics"
+			href="https://www.csis.org/analysis/more-red-ink"
 			class="text-label-x-small"
 			target="_blank"
 			rel="noopener noreferrer"
