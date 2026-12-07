@@ -4,7 +4,7 @@
 	import { calculatorState } from '$lib/stores/calculatorState';
 	import { page } from '$app/state';
 	import { loadData } from '$lib/data/loadData.js';
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '$lib/assets/favicon.png';
 	import AppHeader from '$lib/components/layout/AppHeader.svelte';
 	import Footer from '$lib/components/layout/Footer.svelte';
 	import PageShell from '$lib/components/layout/PageShell.svelte';
