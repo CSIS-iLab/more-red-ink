@@ -11,7 +11,7 @@
 </script>
 
 <svelte:head>
-	<title>Fast-Track Mode | More Red Ink Calculator</title>
+	<title>Fast-Track Mode | Industrial Policy Spending Calculator</title>
 </svelte:head>
 
 <div class="fast-track">

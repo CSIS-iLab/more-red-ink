@@ -28,7 +28,7 @@
 </script>
 
 <svelte:head>
-	<title>User-Driven Mode | More Red Ink Calculator</title>
+	<title>User-Driven Mode | Industrial Policy Spending Calculator</title>
 </svelte:head>
 
 <div class="user-driven">

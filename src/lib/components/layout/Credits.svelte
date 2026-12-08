@@ -12,7 +12,7 @@
 			<div class="credits-group">
 				<div class="credits-bios">
 					<p class="text-body-2-regular">
-						<CreditsLink href="https://www.csis.org/people/scott-kennedy">https://www.csis.org/people/scott-kennedy</CreditsLink
+						<CreditsLink href="https://www.csis.org/people/scott-kennedy">Scott Kennedy</CreditsLink
 						>
 						is senior adviser and trustee chair in Chinese Business and Economics at the Center for Strategic and International Studies (CSIS). A leading authority on Chinese economic policy and U.S.-China commercial relations, Kennedy has been traveling to China for 38 years. His ongoing areas of focus include China’s innovation drive, Chinese industrial policy, U.S.-China relations, and global economic governance. His articles have appeared in a wide array of policy, popular, and academic venues, including the <i>New York Times</i>, the <i>Wall Street Journal</i>, <i>Foreign Affairs</i>,
 						<i>Foreign Policy</i>, and <i>China Quarterly</i>. His recent major publications include <i>The Power of Innovation:
@@ -30,7 +30,7 @@
 
 					<p class="text-body-2-regular">
 						<CreditsLink href="https://www.csis.org/people/ryan-featherston">
-							https://www.csis.org/people/ryan-featherston
+							Ryan Featherston
 						</CreditsLink>
 						is an associate fellow with the Trustee Chair in Chinese Business and Economics at the Center
 						for Strategic and International Studies (CSIS). His research interests include industrial
@@ -120,6 +120,12 @@
 </section>
 
 <style>
+
+  .acknowledgments p,
+  .credits-bios p {
+    line-height: 150%;
+  }
+
 	.credits {
 		color: var(--color-text-secondary);
 		padding: 48px 0 0 0;

@@ -110,7 +110,7 @@
 </script>
 
 <svelte:head>
-	<title>The Results | More Red Ink Calculator</title>
+	<title>The Results | Industrial Policy Spending Calculator</title>
 </svelte:head>
 
 <div class="visualizer">

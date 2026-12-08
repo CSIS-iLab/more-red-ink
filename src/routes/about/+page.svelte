@@ -4,7 +4,7 @@
 </script>
 
 <svelte:head>
-	<title>About | More Red Ink Calculator</title>
+	<title>About | Industrial Policy Spending Calculator</title>
 </svelte:head>
 
 <div class="about-page">

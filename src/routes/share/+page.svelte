@@ -122,7 +122,7 @@
 </script>
 
 <svelte:head>
-	<title>{error === 'link' ? 'Invalid URL' : 'Share'} | More Red Ink Calculator</title>
+	<title>{error === 'link' ? 'Invalid URL' : 'Share'} | Industrial Policy Spending Calculator</title>
 </svelte:head>
 
 <div class="share-page" class:share-page--error={!loading && !payload}>
